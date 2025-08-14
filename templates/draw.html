@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AirDoodle - Draw</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="draw-container">
+      <div class="navbar">
+        <h1>AirDoodle</h1>
+        <div class="nav-buttons">
+          <a href="{{ url_for('index') }}" class="nav-btn">Home</a>
+          <a href="{{ url_for('gallery') }}" class="nav-btn">Gallery</a>
+        </div>
+      </div>
+
+      <div class="content-area">
+        <div class="instructions">
+          <h3>Instructions:</h3>
+          <ul>
+            <li>Index finger up: Draw</li>
+            <li>Index + Middle fingers up: Select color</li>
+            <li>Index + Pinky finger up: Stand by mode</li>
+            <li>Index finger + Thumb: Adjust line thickness</li>
+            <li>Closed hand: Clear canvas</li>
+          </ul>
+        </div>
+
+        <div class="drawing-area">
+          <div class="video-container">
+            <video
+              id="webcam"
+              autoplay
+              playsinline
+              style="display: none"
+            ></video>
+            <canvas id="camera-canvas" width="1280" height="720"></canvas>
+          </div>
+
+          <div class="controls">
+            <button id="save-btn" class="control-btn">Save Drawing</button>
+            <button id="undo-btn" class="control-btn">Undo</button>
+            <button id="redo-btn" class="control-btn">Redo</button>
+            <button id="clear-btn" class="control-btn">Clear Canvas</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>

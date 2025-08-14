@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AirDoodle</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="title-container">
+        <h1>Welcome to AirDoodle</h1>
+        <p>Draw in the air using hand gestures</p>
+      </div>
+      <div class="button-container">
+        <a href="{{ url_for('draw') }}" class="btn">Start Drawing</a>
+        <a href="{{ url_for('gallery') }}" class="btn">View Gallery</a>
+      </div>
+    </div>
+  </body>
+</html>
